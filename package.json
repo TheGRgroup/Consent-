@@ -1,0 +1,13 @@
+{
+  "name": "gr-group-consent-server",
+  "version": "1.0.0",
+  "description": "Public SMS consent opt-in page for GR Group — deploy this folder by itself, not the whole Boldtrailmcp folder.",
+  "type": "module",
+  "main": "consent_server.js",
+  "scripts": {
+    "start": "node consent_server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
